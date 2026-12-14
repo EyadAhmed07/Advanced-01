@@ -70,7 +70,6 @@ namespace Advanced_01.Generic_Constrains
     {
         void Start();
     }
-
     class Repositry<T> where T : Vehicle, IVehicle, new()
     {
         public T Create()
@@ -79,5 +78,4 @@ namespace Advanced_01.Generic_Constrains
         }
     }
     #endregion
-
 }
